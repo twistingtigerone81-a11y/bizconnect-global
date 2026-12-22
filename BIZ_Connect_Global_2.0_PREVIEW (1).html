@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111a35">
+<title>BIZ Connect Global 2.0</title>
+<style>
+:root{--navy:#111a35;--navy2:#18264a;--blue:#477cff;--purple:#7548dc;--ink:#17223d;--muted:#71809c;--line:#e7ebf4;--bg:#f5f7fc;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#101a35 0%,#1b2d57 55%,#5735a5 100%);color:#fff;padding:20px 18px 26px;border-radius:0 0 25px 25px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1050px;margin:auto}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#4c8bff,#9b5cff);display:grid;place-items:center;font-weight:900;box-shadow:0 6px 18px #0003}.pill{border:1px solid #ffffff55;background:#ffffff16;color:#fff;border-radius:20px;padding:9px 13px;font-size:12px}
+.hero{max-width:1050px;margin:27px auto 0}.eyebrow{color:#bfcaff;text-transform:uppercase;letter-spacing:1.8px;font-size:11px;font-weight:700}.hero h1{font-size:clamp(27px,6vw,43px);line-height:1.12;margin:10px 0}.hero p{color:#d5def4;line-height:1.55;margin:0 0 20px;max-width:570px}.searchbar{display:flex;gap:8px;background:#fff;padding:7px;border-radius:14px;max-width:670px;box-shadow:0 10px 30px #0002}.searchbar input{min-width:0;flex:1;border:0;outline:0;padding:10px;font-size:14px;color:#17223d}.btn{border:0;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;padding:12px 16px;font-weight:700;cursor:pointer}.btn.secondary{background:#edf2ff;color:#3159b8}.btn.dark{background:#1a2747}.btn.small{padding:8px 11px;font-size:12px}
+main{max-width:1050px;margin:0 auto;padding:22px 16px 90px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-3px}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 12px;box-shadow:0 5px 16px #17223d06}.stat strong{display:block;font-size:20px}.stat span{font-size:11px;color:var(--muted)}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:25px 0 14px}.sectionhead h2{margin:0;font-size:20px}.sectionhead p{margin:5px 0 0;color:var(--muted);font-size:12px}.categories{display:flex;gap:8px;overflow:auto;padding-bottom:4px}.chip{white-space:nowrap;border:1px solid var(--line);background:#fff;color:#52617d;padding:9px 13px;border-radius:22px;font-size:12px;cursor:pointer}.chip.active{background:#e9efff;color:#315bc4;border-color:#c9d7ff;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.business{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 7px 20px #17223d08}.cover{height:135px;background:linear-gradient(135deg,#263e70,#6c4ab6);display:grid;place-items:center;color:#fff;font-size:36px;position:relative}.cover img{width:100%;height:100%;object-fit:cover}.cover .tag{position:absolute;left:10px;top:10px;background:#ffffffed;color:#35476a;border-radius:15px;padding:5px 8px;font-size:10px;font-weight:700}.bbody{padding:13px}.bbody h3{font-size:15px;margin:0 0 6px}.meta{font-size:11px;color:var(--muted);margin-bottom:8px}.desc{font-size:12px;line-height:1.45;color:#5e6b85;min-height:34px}.contact{display:flex;gap:6px;margin-top:12px}.contact a{flex:1;text-align:center;text-decoration:none;border-radius:9px;background:#edf2ff;color:#3159b8;font-size:11px;font-weight:700;padding:9px 5px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:25px}.panel h2{margin:0 0 7px;font-size:20px}.panel p{color:var(--muted);font-size:13px;line-height:1.5}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#52617d}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe5f1;border-radius:10px;padding:12px;font:inherit;font-size:13px;outline-color:#789cff;background:#fff}.field textarea{min-height:90px;resize:vertical}.notice{font-size:11px;color:var(--muted);margin-top:10px}.empty{grid-column:1/-1;background:#fff;border:1px dashed #ccd5e7;padding:25px;border-radius:14px;text-align:center;color:var(--muted)}
+footer{background:#111a35;color:#c8d2e8;padding:24px 16px;text-align:center;font-size:12px}footer strong{color:#fff}.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom));z-index:5}.bottomnav button{border:0;background:none;color:#71809c;font-size:11px;display:flex;flex-direction:column;gap:4px;align-items:center;cursor:pointer}.bottomnav button b{font-size:18px}.bottomnav button.active{color:#4169d8;font-weight:700}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cover{height:120px}.stats{gap:7px}.stat{padding:12px 9px}.stat strong{font-size:18px}.stat span{font-size:10px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.cover{height:155px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.searchbar .btn{padding:11px}.hero h1{font-size:29px}}
+</style>
+</head>
+<body>
+<header id="home">
+  <div class="top">
+    <div class="brand"><div class="logo">B</div><span>BIZ Connect <span style="color:#b9caff">Global</span></span></div>
+    <button class="pill" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">＋ List your business</button>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">A world of business, connected</div>
+    <h1>Discover businesses.<br>Connect across borders.</h1>
+    <p>Find products, services and inspiring businesses from around the world — all in one place.</p>
+    <div class="searchbar"><input id="search" placeholder="Search businesses, products or country…" oninput="render()"><button class="btn" onclick="render()">Search</button></div>
+  </div>
+</header>
+<main>
+  <div class="stats"><div class="stat"><strong id="count">6</strong><span>Businesses listed</span></div><div class="stat"><strong>🌍 Global</strong><span>Worldwide discovery</span></div><div class="stat"><strong>Free</strong><span>Starter listing</span></div></div>
+  <div class="sectionhead"><div><h2>Explore businesses</h2><p>Discover local talent and international brands.</p></div><button class="btn secondary small" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">＋ Add listing</button></div>
+  <div class="categories" id="categories"></div>
+  <div class="grid" id="listings"></div>
+  <section class="panel" id="register">
+    <h2>Register your business</h2><p>Introduce your business to customers and partners around the world. Fill in the details below to add a listing to this demo website.</p>
+    <form id="businessForm" class="formgrid">
+      <div class="field"><label>Business name *</label><input name="name" required placeholder="e.g. Sunrise Bakery"></div>
+      <div class="field"><label>Category *</label><select name="category" required><option value="">Choose category</option><option>Food</option><option>Fashion</option><option>Technology</option><option>Home services</option><option>Beauty</option><option>Learning</option><option>Transport</option><option>Other</option></select></div>
+      <div class="field"><label>Product or service *</label><input name="service" required placeholder="What do you offer?"></div>
+      <div class="field"><label>Country *</label><input name="country" required placeholder="e.g. Kenya"></div>
+      <div class="field"><label>Phone / WhatsApp</label><input name="phone" placeholder="+254…"></div>
+      <div class="field"><label>Email or website</label><input name="contact" placeholder="hello@example.com"></div>
+      <div class="field full"><label>Business description *</label><textarea name="description" required placeholder="Tell customers about your business…"></textarea></div>
+      <div class="field full"><button class="btn" type="submit">Add my business listing</button></div>
+    </form>
+    <div class="notice">Demo version: listings are saved in this browser on this device. Firebase login, cloud database, image/video uploads and paid promotions need to be connected before public launch.</div>
+  </section>
+  <section class="panel" id="promotions"><h2>Promote your business</h2><p>Showcase a product, special offer or business announcement. Promotion publishing and paid boosting will be added when the cloud backend and payment setup are connected.</p><button class="btn secondary" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Start with a business listing</button></section>
+  <section class="panel" id="account"><h2>Account</h2><p>This preview does not yet have secure sign-in. The next setup stage is connecting Firebase Authentication and Firestore so each business owner can manage their own listing.</p></section>
+</main>
+<footer><strong>BIZ Connect Global 2.0</strong><br>Discover businesses. Share your products. Connect across borders.<br><br>Global business discovery and promotion.</footer>
+<nav class="bottomnav"><button class="active" onclick="go('home',this)"><b>⌂</b>Explore</button><button onclick="go('register',this)"><b>＋</b>Register</button><button onclick="go('promotions',this)"><b>▣</b>Promote</button><button onclick="go('account',this)"><b>◉</b>Account</button></nav>
+<script>
+const starter=[
+{name:"Sunrise Bakery",category:"Food",service:"Fresh bread & cakes",country:"Kenya",description:"Freshly baked favorites for your family, events and everyday moments.",phone:"",contact:"",icon:"🥐"},
+{name:"Mtaa Style Studio",category:"Fashion",service:"Clothing & custom style",country:"Kenya",description:"Modern looks, creative designs and everyday fashion with personality.",phone:"",contact:"",icon:"👗"},
+{name:"BrightByte Repairs",category:"Technology",service:"Phone & computer repair",country:"Kenya",description:"Friendly tech support, device repairs and practical digital solutions.",phone:"",contact:"",icon:"💻"},
+{name:"NeatNest Home Care",category:"Home services",service:"Cleaning & home care",country:"Kenya",description:"Reliable home cleaning and care services to make your space shine.",phone:"",contact:"",icon:"🏡"},
+{name:"Kipepeo Beauty",category:"Beauty",service:"Beauty & personal care",country:"Kenya",description:"Beauty services and products designed to help you feel your best.",phone:"",contact:"",icon:"✨"},
+{name:"StudySteps Tutors",category:"Learning",service:"Tutoring & learning support",country:"Kenya",description:"Supportive learning sessions and educational help for students.",phone:"",contact:"",icon:"📚"}
+];
+let businesses=[...starter],category="All";
+try{const saved=JSON.parse(localStorage.getItem("bizconnect-global-2-listings")||"[]");businesses=[...saved,...starter]}catch(e){}
+const cats=["All","Food","Fashion","Technology","Home services","Beauty","Learning","Transport","Other"];
+document.getElementById("categories").innerHTML=cats.map(c=>`<button class="chip ${c===category?'active':''}" onclick="setCategory('${c}')">${c}</button>`).join("");
+function setCategory(c){category=c;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x.textContent===c));render()}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){let q=document.getElementById("search").value.toLowerCase();let data=businesses.filter(b=>(category==="All"||b.category===category)&&[b.name,b.service,b.category,b.country,b.description].join(" ").toLowerCase().includes(q));document.getElementById("count").textContent=businesses.length;document.getElementById("listings").innerHTML=data.map(b=>`<article class="business"><div class="cover"><span>${esc(b.icon||"🏢")}</span><span class="tag">${esc(b.category)}</span></div><div class="bbody"><h3>${esc(b.name)}</h3><div class="meta">${esc(b.service)} · ${esc(b.country)}</div><div class="desc">${esc(b.description)}</div><div class="contact">${b.phone?`<a href="tel:${esc(b.phone)}">Call</a>`:""}${b.phone?`<a target="_blank" href="https://wa.me/${esc(b.phone.replace(/[^0-9]/g,''))}">WhatsApp</a>`:""}${b.contact?`<a href="mailto:${esc(b.contact)}">Email</a>`:""}${!b.phone&&!b.contact?`<a href="#register">Contact business</a>`:""}</div></div></article>`).join("")||'<div class="empty">No businesses match your search yet. Try another keyword or category.</div>'}
+document.getElementById("businessForm").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.target);const b=Object.fromEntries(f.entries());b.icon="🏢";businesses.unshift(b);try{localStorage.setItem("bizconnect-global-2-listings",JSON.stringify(businesses.filter(x=>!starter.some(s=>s.name===x.name))))}catch(err){}e.target.reset();category="All";document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x.textContent==="All"));render();document.getElementById("home").scrollIntoView({behavior:"smooth"});alert("Business added to this browser preview!");});
+function go(id,el){document.getElementById(id).scrollIntoView({behavior:"smooth"});document.querySelectorAll(".bottomnav button").forEach(b=>b.classList.remove("active"));el.classList.add("active")}
+render();
+</script>
+</body>
+</html>
